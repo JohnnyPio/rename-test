@@ -1,0 +1,30 @@
+# Power Supply Design Notes
+
+Input Voltage: 12V
+Output Voltage: 5V
+Max Current: 3A
+
+Components:
+- U1: Buck Regulator
+- L1: 10uH Inductor
+- C1: 22uF Input Capacitor
+- C2: 47uF Output Capacitor
+- R1: 10k Feedback Resistor
+- R2: 2k Feedback Resistor
+
+Protections:
+- Overcurrent Protection
+- Thermal Shutdown
+- Undervoltage Lockout
+
+Layout Notes:
+- Place input capacitor close to U1
+- Minimize loop area for switching path
+- Use solid ground plane
+
+Revision History:
+- V1: Initial draft
+- V2: Updated feedback network
+- V3: Increased output capacitance
+- V4: Improved layout guidance
+- V5: Finalized component values
