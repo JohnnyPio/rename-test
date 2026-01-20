@@ -28,4 +28,4 @@ Revision History:
 - V3: Increased output capacitance
 - V4: Improved layout guidance
 - V5: Finalized component values
-- V6: Documentation change
+- V6: Documentation change again
